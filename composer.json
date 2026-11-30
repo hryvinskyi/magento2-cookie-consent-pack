@@ -1,0 +1,26 @@
+{
+    "name": "hryvinskyi/magento2-cookie-consent-pack",
+    "version": "1.0.0",
+    "description": "Cookie consent for Magento 2 without a third-party service, with Google consent mode, the Meta pixel and Microsoft UET and Clarity: banner and preferences, a cookie declaration, script and embed gates, cookie guards, consent records and a setup wizard.",
+    "type": "metapackage",
+    "require": {
+        "magento/framework": "*",
+        "hryvinskyi/magento2-cookie-consent": "1.0.*",
+        "hryvinskyi/magento2-cookie-consent-google": "1.0.*",
+        "hryvinskyi/magento2-cookie-consent-meta": "1.0.*",
+        "hryvinskyi/magento2-cookie-consent-microsoft": "1.0.*"
+    },
+    "suggest": {
+        "hryvinskyi/magento2-cookie-consent-llm": "Suggests a category, a provider and a purpose for observed storage names, and writes and translates texts in the admin, through hryvinskyi/magento2-llm",
+        "hryvinskyi/magento2-cookie-consent-data-layer": "Shows the Google tags the GA4 data layer loads as managed by it in the consent admin"
+    },
+    "authors": [
+        {
+            "name": "Volodymyr Hryvinskyi",
+            "email": "volodymyr@hryvinskyi.com"
+        }
+    ],
+    "license": [
+        "MIT"
+    ]
+}
