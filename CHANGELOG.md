@@ -5,6 +5,15 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.5.0] - 2026-12-14
+
+### Changed
+- `hryvinskyi/magento2-cookie-consent` `1.5.*`: under the opt-in model a store can select categories, such as
+  statistics, that run for a visitor who has not chosen yet (**On Before a Choice**); "Reject all", a choice without
+  them and a respected privacy signal turn them off. 1.4 is included: the consent records and the endpoint limits use
+  the visitor address the store trusts, which requires `hryvinskyi/magento2-client-address` `^1.1`. The adapters stay
+  at `1.0.*`.
+
 ## [1.3.0] - 2026-12-02
 
 ### Changed
